@@ -1,2 +1,2 @@
-<a>Welcome to the Agile Intelligence wiki!</a>
+<a href="">Welcome to the Agile Intelligence wiki!</a>
 
